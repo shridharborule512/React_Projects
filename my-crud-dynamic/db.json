@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "role": "Software Engineer",
+    "salary": 95000
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "role": "Product Manager",
+    "salary": 105000
+  },
+  {
+    "id": 3,
+    "name": "Carol White",
+    "role": "UX Designer",
+    "salary": 85000
+  },
+  {
+    "id": 4,
+    "name": "David Brown",
+    "role": "Data Analyst",
+    "salary": 78000
+  },
+  {
+    "id": 5,
+    "name": "Eva Martinez",
+    "role": "DevOps Engineer",
+    "salary": 98000
+  }
+]

@@ -1,0 +1,29 @@
+/* Reset default margin */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #7cd6b5, #4ba255);
+}
+
+/* Center everything */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+/* Heading style */
+h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 28px;
+  text-align: center;
+}
+
+/* Optional: spacing for Login component */
+form {
+  margin-top: 10;
+}

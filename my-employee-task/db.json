@@ -1,0 +1,71 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "role": "Software Engineer",
+      "salary": 75000
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "role": "Project Manager",
+      "salary": 85000
+    },
+    {
+      "id": "3",
+      "name": "Michael Johnson",
+      "role": "UX Designer",
+      "salary": 68000
+    },
+    {
+      "id": "4",
+      "name": "Emily Davis",
+      "role": "Data Analyst",
+      "salary": 62000
+    },
+    {
+      "id": "5",
+      "name": "David Brown",
+      "role": "DevOps Engineer",
+      "salary": 78000
+    },
+    {
+      "id": "6",
+      "name": "Sarah Wilson",
+      "role": "QA Tester",
+      "salary": 58000
+    },
+    {
+      "id": "7",
+      "name": "James Taylor",
+      "role": "Frontend Developer",
+      "salary": 72000
+    },
+    {
+      "id": "8",
+      "name": "Linda Martinez",
+      "role": "Backend Developer",
+      "salary": 74000
+    },
+    {
+      "id": "9",
+      "name": "Patricia Thomas",
+      "role": "Product Owner",
+      "salary": 88000
+    },
+    {
+      "id": "10",
+      "name": "Shridhar",
+      "role": "React Dev",
+      "salary": 1234
+    },
+    {
+      "id": "R3x-k8i3Dls",
+      "name": "Shridhar",
+      "role": "Mern Stack",
+      "salary": 12346
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

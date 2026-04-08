@@ -1,0 +1,53 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Amit Sharma",
+      "role": "Frontend Developer",
+      "salary": 50000
+    },
+    {
+      "id": "2",
+      "name": "Priya Verma",
+      "role": "Backend Developer",
+      "salary": 60000
+    },
+    {
+      "id": "3",
+      "name": "Rahul Patil",
+      "role": "Full Stack Developer",
+      "salary": 70000
+    },
+    {
+      "id": "4",
+      "name": "Sneha Iyer",
+      "role": "UI/UX Designer",
+      "salary": 45000
+    },
+    {
+      "id": "5",
+      "name": "Vikram Singh",
+      "role": "Project Manager",
+      "salary": 80000
+    },
+    {
+      "name": "Raj",
+      "role": "React Dev",
+      "salary": "49202",
+      "id": "6"
+    },
+    {
+      "name": "Pathare prathmesh",
+      "role": "Mern Stack",
+      "salary": "102029",
+      "id": "oNarjgj2czo"
+    },
+    {
+      "name": "Patel prathmesh",
+      "role": "Ai ",
+      "salary": 49231,
+      "id": "D5nM3PT1afk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

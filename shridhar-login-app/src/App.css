@@ -1,0 +1,56 @@
+/* Add these styles to existing CSS */
+
+/* Admin Panel Styles */
+.admin-panel {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #fff3e0;
+  border-radius: 10px;
+  border-left: 4px solid #ff9800;
+}
+
+.admin-panel h3 {
+  color: #ff9800;
+  margin-bottom: 1rem;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-btn {
+  width: auto;
+  background: #ff9800;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.admin-btn:hover {
+  background: #f57c00;
+}
+
+/* Demo credentials styling */
+.demo-credentials {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f7f7f7;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.demo-credentials hr {
+  margin: 10px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.demo-credentials strong {
+  color: #667eea;
+}
+
+/* Form group adjustments */
+.form-group input {
+  text-transform: none;
+}
